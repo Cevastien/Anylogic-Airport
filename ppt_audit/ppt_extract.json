@@ -1,0 +1,331 @@
+{
+  "slide_count": 8,
+  "slide_size_emu": [
+    12192000,
+    6858000
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 4",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide01_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_01.png"
+    },
+    {
+      "slide": 2,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 2",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide02_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_02.png"
+    },
+    {
+      "slide": 3,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 2",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide03_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_03.png"
+    },
+    {
+      "slide": 4,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 2",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide04_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_04.png"
+    },
+    {
+      "slide": 5,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 3",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide05_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_05.png"
+    },
+    {
+      "slide": 6,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 2",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide06_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_06.png"
+    },
+    {
+      "slide": 7,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 2",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide07_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_07.png"
+    },
+    {
+      "slide": 8,
+      "texts": [],
+      "pictures": [
+        {
+          "idx": 1,
+          "name": "Picture 2",
+          "type": "PICTURE (13)",
+          "x": 0,
+          "y": 1390,
+          "w": 12192000,
+          "h": 6855220,
+          "file": "slide08_pic01.png",
+          "image_px": [
+            1919,
+            1079
+          ]
+        }
+      ],
+      "tables": [],
+      "charts": [],
+      "shapes": [],
+      "notes": "",
+      "preview": "C:\\Users\\username\\Models\\Airport_Road\\ppt_audit\\slide_previews\\slide_08.png"
+    }
+  ],
+  "media": [
+    {
+      "slide": 1,
+      "shape": 1,
+      "file": "slide01_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    },
+    {
+      "slide": 2,
+      "shape": 1,
+      "file": "slide02_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    },
+    {
+      "slide": 3,
+      "shape": 1,
+      "file": "slide03_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    },
+    {
+      "slide": 4,
+      "shape": 1,
+      "file": "slide04_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    },
+    {
+      "slide": 5,
+      "shape": 1,
+      "file": "slide05_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    },
+    {
+      "slide": 6,
+      "shape": 1,
+      "file": "slide06_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    },
+    {
+      "slide": 7,
+      "shape": 1,
+      "file": "slide07_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    },
+    {
+      "slide": 8,
+      "shape": 1,
+      "file": "slide08_pic01.png",
+      "size_px": [
+        1919,
+        1079
+      ],
+      "box_emu": [
+        0,
+        1390,
+        12192000,
+        6855220
+      ]
+    }
+  ]
+}

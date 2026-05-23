@@ -1,0 +1,27 @@
+Slide count: 8
+Slide size: 12192000 x 6858000
+
+SLIDE 1
+  PIC[1]: slide01_pic01.png image_px=(1919, 1079)
+
+SLIDE 2
+  PIC[1]: slide02_pic01.png image_px=(1919, 1079)
+
+SLIDE 3
+  PIC[1]: slide03_pic01.png image_px=(1919, 1079)
+
+SLIDE 4
+  PIC[1]: slide04_pic01.png image_px=(1919, 1079)
+
+SLIDE 5
+  PIC[1]: slide05_pic01.png image_px=(1919, 1079)
+
+SLIDE 6
+  PIC[1]: slide06_pic01.png image_px=(1919, 1079)
+
+SLIDE 7
+  PIC[1]: slide07_pic01.png image_px=(1919, 1079)
+
+SLIDE 8
+  PIC[1]: slide08_pic01.png image_px=(1919, 1079)
+
